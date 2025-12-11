@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Telemetria Estradas",
+    "project_dir": "C:\\Users\\lfreita\\PyProjects\\Apontamentos_Estradas_v2",
+    "python_path": "C:\\Users\\lfreita\\PyProjects\\Apontamentos_Estradas_v2\\.venv\\Scripts\\python.exe",
+    "script_path": "C:\\Users\\lfreita\\PyProjects\\Apontamentos_Estradas_v2\\app.py",
+    "run_mode": "python",
+    "last_start": "2025-12-08T13:20:06.313982",
+    "last_stop": "2025-12-08T13:22:05.926034",
+    "total_run_seconds": 175.99017
+  },
+  {
+    "name": "CreditScore",
+    "project_dir": "C:\\Users\\lfreita\\PyProjects\\Credit_Score",
+    "python_path": "C:\\Users\\lfreita\\PyProjects\\Credit_Score\\.venv\\Scripts\\python.exe",
+    "script_path": "C:\\Users\\lfreita\\PyProjects\\Credit_Score\\app.py",
+    "run_mode": "python",
+    "last_start": "2025-12-08T13:20:11.987938",
+    "last_stop": "2025-12-08T13:22:04.624117",
+    "total_run_seconds": 112.636179
+  },
+  {
+    "name": "teste streamlit",
+    "project_dir": "C:\\Users\\lfreita\\PyProjects\\teste_streamlit",
+    "python_path": "C:\\Users\\lfreita\\PyProjects\\teste_streamlit\\.venv\\Scripts\\python.exe",
+    "script_path": "C:\\Users\\lfreita\\PyProjects\\teste_streamlit\\app.py",
+    "run_mode": "streamlit",
+    "last_start": "2025-12-08T16:16:57.289989",
+    "last_stop": "2025-12-08T16:17:24.607642",
+    "total_run_seconds": 27.311641
+  }
+]

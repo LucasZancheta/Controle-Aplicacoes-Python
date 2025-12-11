@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Production Planning Optimization",
+    "project_dir": "C:\\PCP_Optimization",
+    "python_path": "C:\\PCP_Optimization\\.venv\\Scripts\\python.exe",
+    "script_path": "C:\\PCP_Optimization\\app.py",
+    "run_mode": "python",
+    "last_start": "2025-12-08T16:45:44.437494",
+    "last_stop": null,
+    "total_run_seconds": 0.0
+  },
+  {
+    "name": "CashFlow",
+    "project_dir": "C:\\CashFlow",
+    "python_path": "C:\\CashFlow\\.venv\\Scripts\\python.exe",
+    "script_path": "C:\\CashFlow\\app.py",
+    "run_mode": "python",
+    "last_start": "2025-12-08T16:45:46.407334",
+    "last_stop": null,
+    "total_run_seconds": 0.0
+  },
+  {
+    "name": "CreditScore",
+    "project_dir": "C:\\CreditScore",
+    "python_path": "C:\\CreditScore\\.venv\\Scripts\\python.exe",
+    "script_path": "C:\\CreditScore\\app.py",
+    "run_mode": "python",
+    "last_start": "2025-12-08T16:45:47.931370",
+    "last_stop": null,
+    "total_run_seconds": 0.0
+  },
+  {
+    "name": "Telemetria Estradas",
+    "project_dir": "C:\\POC_Estradas",
+    "python_path": "C:\\POC_Estradas\\.venv\\Scripts\\python.exe",
+    "script_path": "C:\\POC_Estradas\\app.py",
+    "run_mode": "python",
+    "last_start": "2025-12-08T16:45:49.453666",
+    "last_stop": null,
+    "total_run_seconds": 0.0
+  },
+  {
+    "name": "TinderMRO",
+    "project_dir": "C:\\TinderMRO",
+    "python_path": "C:\\TinderMRO\\.venv\\Scripts\\python.exe",
+    "script_path": "C:\\TinderMRO\\app.py",
+    "run_mode": "streamlit",
+    "last_start": "2025-12-08T16:45:51.273451",
+    "last_stop": null,
+    "total_run_seconds": 0.0
+  },
+  {
+    "name": "Histórico NARI",
+    "project_dir": "C:\\HistoricoNARI",
+    "python_path": "C:\\HistoricoNARI\\.venv\\Scripts\\python.exe",
+    "script_path": "C:\\HistoricoNARI\\app.py",
+    "run_mode": "streamlit",
+    "last_start": "2025-12-08T16:45:52.962229",
+    "last_stop": null,
+    "total_run_seconds": 0.0
+  },
+  {
+    "name": "Sintonia PID",
+    "project_dir": "C:\\sylvamo-manufatura-sintonia",
+    "python_path": "C:\\sylvamo-manufatura-sintonia\\.venv\\Scripts\\python.exe",
+    "script_path": "C:\\sylvamo-manufatura-sintonia\\app.py",
+    "run_mode": "streamlit",
+    "last_start": "2025-12-08T16:45:54.969451",
+    "last_stop": null,
+    "total_run_seconds": 0.0
+  }
+]
